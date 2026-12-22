@@ -1,3 +1,12 @@
+- title: "AccessWorld: A Benchmark for Computer Use Agents Operating Assistive Technologies"
+  author: "Valerie Sazonova, **Saelyne Yang**, Peya Mowar, Jeff Bigham, Yi-Hao Peng"
+  venue: "ICLR 2027"
+  year: 2027
+  type: conference
+  img: "./../assets/img/accessworld.png"
+  materials:
+  award: ""
+  link: ""
 - title: "Contexty: Capturing and Organizing In-situ Thoughts for Context-Aware AI Support"
   author: "Yoonsu Kim, Chanbin Park, Kihoon Son, **Saelyne Yang**, Juho Kim"
   venue: "UIST 2026"
